@@ -330,5 +330,6 @@ collections:
   # projects
   projects:
     output: true
+    sort_by: project-page-sort-id # also sets the Previous/Next order
 
 collections_dir: collections
