@@ -35,7 +35,7 @@ As you move through the levels, more music making features are unlocked, includi
 # Design & Programming
 For a long writeup of Goons, with design and programming decisions and challenges, please read the article below.
 
-[Goons Closedown Report](https://admiralegg.github.io/goons/Goons-ClosedownReport)
+[Goons Closedown Report](/goons/Goons-ClosedownReport)
 
 # Key Learnings
 - Integrated audio using FMOD, with some advanced features such as triggered events on a beat.
