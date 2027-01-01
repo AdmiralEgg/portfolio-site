@@ -16,7 +16,7 @@ The goal was to experiment with the combination of a modern AI NPC, and classic 
 
 Below is a video of the result,
 
-[![Spinning Cube Demo](http://img.youtube.com/vi/wqqJ8Wv3Zmw/0.jpg)](https://youtu.be/wqqJ8Wv3Zmw "Spinning Cube Demo")
+[![Spinning Cube Demo](https://img.youtube.com/vi/wqqJ8Wv3Zmw/0.jpg)](https://youtu.be/wqqJ8Wv3Zmw "Spinning Cube Demo")
 
 Spinning Cube was demonstrated at Interactive Futures 2024.
 

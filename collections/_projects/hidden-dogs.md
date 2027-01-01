@@ -17,6 +17,7 @@ header:
 
 <p style="text-align: center;">
     <a href="https://store.steampowered.com/app/3363810/" class="btn btn--primary equal-width">Get it on Steam!</a>
+    <a href="https://hiddendogs.com" class="btn btn--primary equal-width">Visit the Website!</a>
 </p>
 
 *Hidden Dogs was released on Steam in September 2025.*
